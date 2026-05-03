@@ -1,5 +1,3 @@
-# index.html
-ターゲット1400のテストサイト
 <!DOCTYPE html>
 <html lang="ja">
 <head>
